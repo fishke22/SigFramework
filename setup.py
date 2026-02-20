@@ -10,7 +10,7 @@ setup(
     author='mohamed shahat',
     author_email='mohamedshahat028@gmail.com',
     description="SIG Framework it's an update for sigploit",
-    install_requires=['PyQt5==5.15.6','flask==1.1.2'],
+    install_requires=['PyQt5==5.15.6','flask==3.1.3'],
     entry_points={
         'console_scripts': [
             'SigFramework_cli=sig_framwork_cli:main_cli',
